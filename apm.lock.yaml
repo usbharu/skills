@@ -1,0 +1,157 @@
+lockfile_version: '4'
+apm_version: 0.40.0
+manifest_targets:
+- claude
+- codex
+- cursor
+- opencode
+dependencies:
+- repo_url: _local/logging-guide
+  name: logging-guide
+  version: unknown
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/logging-guide
+  - .agents/skills/logging-guide/SKILL.md
+  - .claude/skills/logging-guide
+  - .claude/skills/logging-guide/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/logging-guide/SKILL.md: sha256:ade2ad8b58ac9c6a977f9cdfd68eaf1385602c63703ddb88903ab77557695157
+    .claude/skills/logging-guide/SKILL.md: sha256:ade2ad8b58ac9c6a977f9cdfd68eaf1385602c63703ddb88903ab77557695157
+  source: local
+  local_path: ./logging-guide
+  content_hash: sha256:740fdb9c8a2cae2f600688a9717847e2273b5dc3e3ae5605f1a64973b0df436f
+- repo_url: mizchi/skills
+  name: empirical-prompt-tuning
+  host: github.com
+  resolved_commit: fe0655eef133d71839251aecf8fd13ca6a9eeb80
+  version: unknown
+  virtual_path: empirical-prompt-tuning
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/empirical-prompt-tuning
+  - .agents/skills/empirical-prompt-tuning/README.md
+  - .agents/skills/empirical-prompt-tuning/SKILL-ja.md
+  - .agents/skills/empirical-prompt-tuning/SKILL.md
+  - .claude/skills/empirical-prompt-tuning
+  - .claude/skills/empirical-prompt-tuning/README.md
+  - .claude/skills/empirical-prompt-tuning/SKILL-ja.md
+  - .claude/skills/empirical-prompt-tuning/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/empirical-prompt-tuning/README.md: sha256:0381b09cb59997829e8d2241585c2f9056c4cd9b0adc12bc09572d949d266bcd
+    .agents/skills/empirical-prompt-tuning/SKILL-ja.md: sha256:d61f3d60f5e5e64d8112bbec609fc4552619fdeee9bb685d5a2786910c0e2a2e
+    .agents/skills/empirical-prompt-tuning/SKILL.md: sha256:f8d50b699e5c3029152c362a2936cdedb6167c2d69bdfb68a77d959ce4d78fe2
+    .claude/skills/empirical-prompt-tuning/README.md: sha256:0381b09cb59997829e8d2241585c2f9056c4cd9b0adc12bc09572d949d266bcd
+    .claude/skills/empirical-prompt-tuning/SKILL-ja.md: sha256:d61f3d60f5e5e64d8112bbec609fc4552619fdeee9bb685d5a2786910c0e2a2e
+    .claude/skills/empirical-prompt-tuning/SKILL.md: sha256:f8d50b699e5c3029152c362a2936cdedb6167c2d69bdfb68a77d959ce4d78fe2
+  content_hash: sha256:99e533fa41a7c1e65552a1e66226fccd9e47f029858e6aa604933090fbd7eb3e
+deployments:
+- kind: project-relative
+  target: claude
+  value: .claude/skills/empirical-prompt-tuning
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/skills/empirical-prompt-tuning
+  active_owner: mizchi/skills/empirical-prompt-tuning
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/empirical-prompt-tuning/README.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/skills/empirical-prompt-tuning
+  active_owner: mizchi/skills/empirical-prompt-tuning
+  content_hash: sha256:0381b09cb59997829e8d2241585c2f9056c4cd9b0adc12bc09572d949d266bcd
+- kind: project-relative
+  target: claude
+  value: .claude/skills/empirical-prompt-tuning/SKILL-ja.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/skills/empirical-prompt-tuning
+  active_owner: mizchi/skills/empirical-prompt-tuning
+  content_hash: sha256:d61f3d60f5e5e64d8112bbec609fc4552619fdeee9bb685d5a2786910c0e2a2e
+- kind: project-relative
+  target: claude
+  value: .claude/skills/empirical-prompt-tuning/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/skills/empirical-prompt-tuning
+  active_owner: mizchi/skills/empirical-prompt-tuning
+  content_hash: sha256:f8d50b699e5c3029152c362a2936cdedb6167c2d69bdfb68a77d959ce4d78fe2
+- kind: project-relative
+  target: claude
+  value: .claude/skills/logging-guide
+  runtime: null
+  scope: project
+  owners:
+  - ./logging-guide
+  active_owner: ./logging-guide
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/logging-guide/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ./logging-guide
+  active_owner: ./logging-guide
+  content_hash: sha256:ade2ad8b58ac9c6a977f9cdfd68eaf1385602c63703ddb88903ab77557695157
+- kind: project-relative
+  target: codex
+  value: .agents/skills/empirical-prompt-tuning
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/skills/empirical-prompt-tuning
+  active_owner: mizchi/skills/empirical-prompt-tuning
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/empirical-prompt-tuning/README.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/skills/empirical-prompt-tuning
+  active_owner: mizchi/skills/empirical-prompt-tuning
+  content_hash: sha256:0381b09cb59997829e8d2241585c2f9056c4cd9b0adc12bc09572d949d266bcd
+- kind: project-relative
+  target: codex
+  value: .agents/skills/empirical-prompt-tuning/SKILL-ja.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/skills/empirical-prompt-tuning
+  active_owner: mizchi/skills/empirical-prompt-tuning
+  content_hash: sha256:d61f3d60f5e5e64d8112bbec609fc4552619fdeee9bb685d5a2786910c0e2a2e
+- kind: project-relative
+  target: codex
+  value: .agents/skills/empirical-prompt-tuning/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mizchi/skills/empirical-prompt-tuning
+  active_owner: mizchi/skills/empirical-prompt-tuning
+  content_hash: sha256:f8d50b699e5c3029152c362a2936cdedb6167c2d69bdfb68a77d959ce4d78fe2
+- kind: project-relative
+  target: codex
+  value: .agents/skills/logging-guide
+  runtime: null
+  scope: project
+  owners:
+  - ./logging-guide
+  active_owner: ./logging-guide
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/logging-guide/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ./logging-guide
+  active_owner: ./logging-guide
+  content_hash: sha256:ade2ad8b58ac9c6a977f9cdfd68eaf1385602c63703ddb88903ab77557695157

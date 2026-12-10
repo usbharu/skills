@@ -1,0 +1,20 @@
+name: skills
+version: 1.0.0
+description: usbharu skills
+author: usbharu
+# Which agent platforms to deploy to.
+# Resolution order: --target flag > this field > 'apm config set target'
+# > auto-detect from filesystem.
+# Accepted values: agent-skills, antigravity, claude, codex, copilot, cursor, gemini, grok-bot, grok-build, hermes, kiro, opencode, pi, windsurf
+targets:
+  - claude
+  - codex
+  - cursor
+  - opencode
+dependencies:
+  apm:
+    - ./logging-guide
+    - mizchi/skills/empirical-prompt-tuning
+  mcp: []
+includes: auto
+scripts: {}

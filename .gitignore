@@ -1,0 +1,13 @@
+# APM generated harness outputs
+.agents/
+.claude/
+.codex/
+.cursor/
+.opencode/
+.apm-local/
+CLAUDE.md
+
+# APM dependencies
+apm_modules/
+
+.DS_Store
