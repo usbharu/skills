@@ -6,6 +6,21 @@ manifest_targets:
 - cursor
 - opencode
 dependencies:
+- repo_url: _local/github-pr-create
+  name: github-pr-create
+  version: unknown
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/github-pr-create
+  - .agents/skills/github-pr-create/SKILL.md
+  - .claude/skills/github-pr-create
+  - .claude/skills/github-pr-create/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/github-pr-create/SKILL.md: sha256:8d2107b58b8f7cee4aa1145738a43af983cd64044fe8bf8ac54103edb8455025
+    .claude/skills/github-pr-create/SKILL.md: sha256:8d2107b58b8f7cee4aa1145738a43af983cd64044fe8bf8ac54103edb8455025
+  source: local
+  local_path: ./github-pr-create
+  content_hash: sha256:997876f3e1952f0b81c2c0f43f3ae8bf9160e2b90d6caa4a08ccd23e1a017271
 - repo_url: _local/logging-guide
   name: logging-guide
   version: unknown
@@ -16,11 +31,11 @@ dependencies:
   - .claude/skills/logging-guide
   - .claude/skills/logging-guide/SKILL.md
   deployed_file_hashes:
-    .agents/skills/logging-guide/SKILL.md: sha256:ade2ad8b58ac9c6a977f9cdfd68eaf1385602c63703ddb88903ab77557695157
-    .claude/skills/logging-guide/SKILL.md: sha256:ade2ad8b58ac9c6a977f9cdfd68eaf1385602c63703ddb88903ab77557695157
+    .agents/skills/logging-guide/SKILL.md: sha256:01d8291499f5e720a2c240d6248ee07d6641cfe13fe969ec84d6944fd0cdebb3
+    .claude/skills/logging-guide/SKILL.md: sha256:01d8291499f5e720a2c240d6248ee07d6641cfe13fe969ec84d6944fd0cdebb3
   source: local
   local_path: ./logging-guide
-  content_hash: sha256:740fdb9c8a2cae2f600688a9717847e2273b5dc3e3ae5605f1a64973b0df436f
+  content_hash: sha256:d3b8952961f1e521de61eaf46c382386479fc280deff045135da91accab3323c
 - repo_url: mizchi/skills
   name: empirical-prompt-tuning
   host: github.com
@@ -85,6 +100,24 @@ deployments:
   content_hash: sha256:f8d50b699e5c3029152c362a2936cdedb6167c2d69bdfb68a77d959ce4d78fe2
 - kind: project-relative
   target: claude
+  value: .claude/skills/github-pr-create
+  runtime: null
+  scope: project
+  owners:
+  - ./github-pr-create
+  active_owner: ./github-pr-create
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/github-pr-create/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ./github-pr-create
+  active_owner: ./github-pr-create
+  content_hash: sha256:8d2107b58b8f7cee4aa1145738a43af983cd64044fe8bf8ac54103edb8455025
+- kind: project-relative
+  target: claude
   value: .claude/skills/logging-guide
   runtime: null
   scope: project
@@ -100,7 +133,7 @@ deployments:
   owners:
   - ./logging-guide
   active_owner: ./logging-guide
-  content_hash: sha256:ade2ad8b58ac9c6a977f9cdfd68eaf1385602c63703ddb88903ab77557695157
+  content_hash: sha256:01d8291499f5e720a2c240d6248ee07d6641cfe13fe969ec84d6944fd0cdebb3
 - kind: project-relative
   target: codex
   value: .agents/skills/empirical-prompt-tuning
@@ -139,6 +172,24 @@ deployments:
   content_hash: sha256:f8d50b699e5c3029152c362a2936cdedb6167c2d69bdfb68a77d959ce4d78fe2
 - kind: project-relative
   target: codex
+  value: .agents/skills/github-pr-create
+  runtime: null
+  scope: project
+  owners:
+  - ./github-pr-create
+  active_owner: ./github-pr-create
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/github-pr-create/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ./github-pr-create
+  active_owner: ./github-pr-create
+  content_hash: sha256:8d2107b58b8f7cee4aa1145738a43af983cd64044fe8bf8ac54103edb8455025
+- kind: project-relative
+  target: codex
   value: .agents/skills/logging-guide
   runtime: null
   scope: project
@@ -154,4 +205,4 @@ deployments:
   owners:
   - ./logging-guide
   active_owner: ./logging-guide
-  content_hash: sha256:ade2ad8b58ac9c6a977f9cdfd68eaf1385602c63703ddb88903ab77557695157
+  content_hash: sha256:01d8291499f5e720a2c240d6248ee07d6641cfe13fe969ec84d6944fd0cdebb3

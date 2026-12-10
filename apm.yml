@@ -14,6 +14,7 @@ targets:
 dependencies:
   apm:
     - ./logging-guide
+    - ./github-pr-create
     - mizchi/skills/empirical-prompt-tuning
   mcp: []
 includes: auto

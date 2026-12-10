@@ -11,3 +11,6 @@ CLAUDE.md
 apm_modules/
 
 .DS_Store
+
+# Local skill evaluation workspaces
+github-pr-create-workspace/
