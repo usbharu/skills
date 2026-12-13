@@ -36,6 +36,44 @@ dependencies:
   source: local
   local_path: ./logging-guide
   content_hash: sha256:d3b8952961f1e521de61eaf46c382386479fc280deff045135da91accab3323c
+- repo_url: _local/usbharu-notes-read
+  name: usbharu-notes-read
+  version: unknown
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/usbharu-notes-read
+  - .agents/skills/usbharu-notes-read/SKILL.md
+  - .agents/skills/usbharu-notes-read/scripts/find_notes.py
+  - .claude/skills/usbharu-notes-read
+  - .claude/skills/usbharu-notes-read/SKILL.md
+  - .claude/skills/usbharu-notes-read/scripts/find_notes.py
+  deployed_file_hashes:
+    .agents/skills/usbharu-notes-read/SKILL.md: sha256:3b2970c8f2a5343a741c1087b0184fab2247c82f9e74689b3684687084553c3b
+    .agents/skills/usbharu-notes-read/scripts/find_notes.py: sha256:6e3fc41e8baf00acb91f1eabd4f13728caafa62dfced02de731fb75051f14f79
+    .claude/skills/usbharu-notes-read/SKILL.md: sha256:3b2970c8f2a5343a741c1087b0184fab2247c82f9e74689b3684687084553c3b
+    .claude/skills/usbharu-notes-read/scripts/find_notes.py: sha256:6e3fc41e8baf00acb91f1eabd4f13728caafa62dfced02de731fb75051f14f79
+  source: local
+  local_path: ./usbharu-notes-read
+  content_hash: sha256:04220178e50a0ea462937495abbbba9dbacf7037f33540a07134cc7de2ad8cd3
+- repo_url: _local/usbharu-notes-write
+  name: usbharu-notes-write
+  version: unknown
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/usbharu-notes-write
+  - .agents/skills/usbharu-notes-write/SKILL.md
+  - .agents/skills/usbharu-notes-write/scripts/note.py
+  - .claude/skills/usbharu-notes-write
+  - .claude/skills/usbharu-notes-write/SKILL.md
+  - .claude/skills/usbharu-notes-write/scripts/note.py
+  deployed_file_hashes:
+    .agents/skills/usbharu-notes-write/SKILL.md: sha256:11371f254487bb3cc2066a87d8dc70288f349ed7fd8a976255087fa88fcc0cd4
+    .agents/skills/usbharu-notes-write/scripts/note.py: sha256:7c01601dee7b8cfeb548eedde1c43be8e7e1a852df27779372e18156d723380f
+    .claude/skills/usbharu-notes-write/SKILL.md: sha256:11371f254487bb3cc2066a87d8dc70288f349ed7fd8a976255087fa88fcc0cd4
+    .claude/skills/usbharu-notes-write/scripts/note.py: sha256:7c01601dee7b8cfeb548eedde1c43be8e7e1a852df27779372e18156d723380f
+  source: local
+  local_path: ./usbharu-notes-write
+  content_hash: sha256:3ec77fd3cda05295563e3920f1b9c996a9a2a973f6604fda50c1d6a6890d8143
 - repo_url: mizchi/skills
   name: empirical-prompt-tuning
   host: github.com
@@ -135,6 +173,60 @@ deployments:
   active_owner: ./logging-guide
   content_hash: sha256:01d8291499f5e720a2c240d6248ee07d6641cfe13fe969ec84d6944fd0cdebb3
 - kind: project-relative
+  target: claude
+  value: .claude/skills/usbharu-notes-read
+  runtime: null
+  scope: project
+  owners:
+  - ./usbharu-notes-read
+  active_owner: ./usbharu-notes-read
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/usbharu-notes-read/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ./usbharu-notes-read
+  active_owner: ./usbharu-notes-read
+  content_hash: sha256:3b2970c8f2a5343a741c1087b0184fab2247c82f9e74689b3684687084553c3b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/usbharu-notes-read/scripts/find_notes.py
+  runtime: null
+  scope: project
+  owners:
+  - ./usbharu-notes-read
+  active_owner: ./usbharu-notes-read
+  content_hash: sha256:6e3fc41e8baf00acb91f1eabd4f13728caafa62dfced02de731fb75051f14f79
+- kind: project-relative
+  target: claude
+  value: .claude/skills/usbharu-notes-write
+  runtime: null
+  scope: project
+  owners:
+  - ./usbharu-notes-write
+  active_owner: ./usbharu-notes-write
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/usbharu-notes-write/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ./usbharu-notes-write
+  active_owner: ./usbharu-notes-write
+  content_hash: sha256:11371f254487bb3cc2066a87d8dc70288f349ed7fd8a976255087fa88fcc0cd4
+- kind: project-relative
+  target: claude
+  value: .claude/skills/usbharu-notes-write/scripts/note.py
+  runtime: null
+  scope: project
+  owners:
+  - ./usbharu-notes-write
+  active_owner: ./usbharu-notes-write
+  content_hash: sha256:7c01601dee7b8cfeb548eedde1c43be8e7e1a852df27779372e18156d723380f
+- kind: project-relative
   target: codex
   value: .agents/skills/empirical-prompt-tuning
   runtime: null
@@ -206,3 +298,57 @@ deployments:
   - ./logging-guide
   active_owner: ./logging-guide
   content_hash: sha256:01d8291499f5e720a2c240d6248ee07d6641cfe13fe969ec84d6944fd0cdebb3
+- kind: project-relative
+  target: codex
+  value: .agents/skills/usbharu-notes-read
+  runtime: null
+  scope: project
+  owners:
+  - ./usbharu-notes-read
+  active_owner: ./usbharu-notes-read
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/usbharu-notes-read/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ./usbharu-notes-read
+  active_owner: ./usbharu-notes-read
+  content_hash: sha256:3b2970c8f2a5343a741c1087b0184fab2247c82f9e74689b3684687084553c3b
+- kind: project-relative
+  target: codex
+  value: .agents/skills/usbharu-notes-read/scripts/find_notes.py
+  runtime: null
+  scope: project
+  owners:
+  - ./usbharu-notes-read
+  active_owner: ./usbharu-notes-read
+  content_hash: sha256:6e3fc41e8baf00acb91f1eabd4f13728caafa62dfced02de731fb75051f14f79
+- kind: project-relative
+  target: codex
+  value: .agents/skills/usbharu-notes-write
+  runtime: null
+  scope: project
+  owners:
+  - ./usbharu-notes-write
+  active_owner: ./usbharu-notes-write
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/usbharu-notes-write/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ./usbharu-notes-write
+  active_owner: ./usbharu-notes-write
+  content_hash: sha256:11371f254487bb3cc2066a87d8dc70288f349ed7fd8a976255087fa88fcc0cd4
+- kind: project-relative
+  target: codex
+  value: .agents/skills/usbharu-notes-write/scripts/note.py
+  runtime: null
+  scope: project
+  owners:
+  - ./usbharu-notes-write
+  active_owner: ./usbharu-notes-write
+  content_hash: sha256:7c01601dee7b8cfeb548eedde1c43be8e7e1a852df27779372e18156d723380f
