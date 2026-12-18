@@ -58,7 +58,7 @@ python3 "$SKILL_DIR/scripts/note.py" list --keyword <語>
 
 - 同じタスクのノートがあれば、新規作成せず追記する。
 - 別トピックなら新規作成する。判断に迷う場合は、記録自体を止めず、新しいノートを作って最後に報告する。
-- `list` は全件を新しい順に出す。`--keyword` でタイトル・本文・ブランチを絞れる。
+- `list` は新しい順に最大20件を表示する（全件は `--all`）。`--keyword` でタイトル・本文・ブランチを絞れる。
 
 ### 2. 新規ノートを作る
 
@@ -76,9 +76,11 @@ python3 "$SKILL_DIR/scripts/note.py" new \
 ### 3. 既存ノートに追記する
 
 ```bash
-python3 "$SKILL_DIR/scripts/note.py" context .git/.usbharu/2026-12-01-auth-token-refresh.md
+NOTES_DIR=$(python3 "$SKILL_DIR/scripts/note.py" path)
+python3 "$SKILL_DIR/scripts/note.py" context "$NOTES_DIR/2026-12-01-auth-token-refresh.md"
 ```
 
+- `context` に渡すパスは、`list` が表示する絶対パスか、`note.py path` で得たノートディレクトリ配下のパスを使う。linked worktree では `.git` がファイルなので `.git/.usbharu/...` は使えない。
 - 現在のブランチと HEAD コミットを front matter に追加する。
 - 既に同じ値があれば重複しない。
 - `updated` を今日の日付に更新する。
