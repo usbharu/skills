@@ -1,5 +1,5 @@
 lockfile_version: '4'
-apm_version: 0.40.0
+apm_version: 0.40.1
 manifest_targets:
 - claude
 - codex
@@ -16,11 +16,11 @@ dependencies:
   - .claude/skills/github-pr-create
   - .claude/skills/github-pr-create/SKILL.md
   deployed_file_hashes:
-    .agents/skills/github-pr-create/SKILL.md: sha256:8d2107b58b8f7cee4aa1145738a43af983cd64044fe8bf8ac54103edb8455025
-    .claude/skills/github-pr-create/SKILL.md: sha256:8d2107b58b8f7cee4aa1145738a43af983cd64044fe8bf8ac54103edb8455025
+    .agents/skills/github-pr-create/SKILL.md: sha256:8806657072e0a93097e41c7fe63057026d48ae23303260d9be1b266d5c08c017
+    .claude/skills/github-pr-create/SKILL.md: sha256:8806657072e0a93097e41c7fe63057026d48ae23303260d9be1b266d5c08c017
   source: local
   local_path: ./github-pr-create
-  content_hash: sha256:997876f3e1952f0b81c2c0f43f3ae8bf9160e2b90d6caa4a08ccd23e1a017271
+  content_hash: sha256:a9efd3928b157fade3d5f04e5b7d3f3f147debe4d28a371b0eacfbe294d0f4a7
 - repo_url: _local/logging-guide
   name: logging-guide
   version: unknown
@@ -48,13 +48,13 @@ dependencies:
   - .claude/skills/usbharu-notes-read/SKILL.md
   - .claude/skills/usbharu-notes-read/scripts/find_notes.py
   deployed_file_hashes:
-    .agents/skills/usbharu-notes-read/SKILL.md: sha256:3b2970c8f2a5343a741c1087b0184fab2247c82f9e74689b3684687084553c3b
+    .agents/skills/usbharu-notes-read/SKILL.md: sha256:17e08c74535f40a1f0ed51fadb35dac7860f8b8065af94a62c6c2310b75daa1a
     .agents/skills/usbharu-notes-read/scripts/find_notes.py: sha256:6e3fc41e8baf00acb91f1eabd4f13728caafa62dfced02de731fb75051f14f79
-    .claude/skills/usbharu-notes-read/SKILL.md: sha256:3b2970c8f2a5343a741c1087b0184fab2247c82f9e74689b3684687084553c3b
+    .claude/skills/usbharu-notes-read/SKILL.md: sha256:17e08c74535f40a1f0ed51fadb35dac7860f8b8065af94a62c6c2310b75daa1a
     .claude/skills/usbharu-notes-read/scripts/find_notes.py: sha256:6e3fc41e8baf00acb91f1eabd4f13728caafa62dfced02de731fb75051f14f79
   source: local
   local_path: ./usbharu-notes-read
-  content_hash: sha256:04220178e50a0ea462937495abbbba9dbacf7037f33540a07134cc7de2ad8cd3
+  content_hash: sha256:fb33fed5006817738791c5f5276d3034e90c30eeaa884e5d0cf3a8202da75e49
 - repo_url: _local/usbharu-notes-write
   name: usbharu-notes-write
   version: unknown
@@ -67,13 +67,13 @@ dependencies:
   - .claude/skills/usbharu-notes-write/SKILL.md
   - .claude/skills/usbharu-notes-write/scripts/note.py
   deployed_file_hashes:
-    .agents/skills/usbharu-notes-write/SKILL.md: sha256:11371f254487bb3cc2066a87d8dc70288f349ed7fd8a976255087fa88fcc0cd4
+    .agents/skills/usbharu-notes-write/SKILL.md: sha256:4eb5af80bee0a276e21561d8f350732a18005254eb11016195b1e75aa0b81812
     .agents/skills/usbharu-notes-write/scripts/note.py: sha256:7c01601dee7b8cfeb548eedde1c43be8e7e1a852df27779372e18156d723380f
-    .claude/skills/usbharu-notes-write/SKILL.md: sha256:11371f254487bb3cc2066a87d8dc70288f349ed7fd8a976255087fa88fcc0cd4
+    .claude/skills/usbharu-notes-write/SKILL.md: sha256:4eb5af80bee0a276e21561d8f350732a18005254eb11016195b1e75aa0b81812
     .claude/skills/usbharu-notes-write/scripts/note.py: sha256:7c01601dee7b8cfeb548eedde1c43be8e7e1a852df27779372e18156d723380f
   source: local
   local_path: ./usbharu-notes-write
-  content_hash: sha256:3ec77fd3cda05295563e3920f1b9c996a9a2a973f6604fda50c1d6a6890d8143
+  content_hash: sha256:a4bae50eff97a3cdd5c4ec2d247ba468e875e0ac9c91da780e0e65d2c207822a
 - repo_url: mizchi/skills
   name: empirical-prompt-tuning
   host: github.com
@@ -153,7 +153,7 @@ deployments:
   owners:
   - ./github-pr-create
   active_owner: ./github-pr-create
-  content_hash: sha256:8d2107b58b8f7cee4aa1145738a43af983cd64044fe8bf8ac54103edb8455025
+  content_hash: sha256:8806657072e0a93097e41c7fe63057026d48ae23303260d9be1b266d5c08c017
 - kind: project-relative
   target: claude
   value: .claude/skills/logging-guide
@@ -189,7 +189,7 @@ deployments:
   owners:
   - ./usbharu-notes-read
   active_owner: ./usbharu-notes-read
-  content_hash: sha256:3b2970c8f2a5343a741c1087b0184fab2247c82f9e74689b3684687084553c3b
+  content_hash: sha256:17e08c74535f40a1f0ed51fadb35dac7860f8b8065af94a62c6c2310b75daa1a
 - kind: project-relative
   target: claude
   value: .claude/skills/usbharu-notes-read/scripts/find_notes.py
@@ -216,7 +216,7 @@ deployments:
   owners:
   - ./usbharu-notes-write
   active_owner: ./usbharu-notes-write
-  content_hash: sha256:11371f254487bb3cc2066a87d8dc70288f349ed7fd8a976255087fa88fcc0cd4
+  content_hash: sha256:4eb5af80bee0a276e21561d8f350732a18005254eb11016195b1e75aa0b81812
 - kind: project-relative
   target: claude
   value: .claude/skills/usbharu-notes-write/scripts/note.py
@@ -279,7 +279,7 @@ deployments:
   owners:
   - ./github-pr-create
   active_owner: ./github-pr-create
-  content_hash: sha256:8d2107b58b8f7cee4aa1145738a43af983cd64044fe8bf8ac54103edb8455025
+  content_hash: sha256:8806657072e0a93097e41c7fe63057026d48ae23303260d9be1b266d5c08c017
 - kind: project-relative
   target: codex
   value: .agents/skills/logging-guide
@@ -315,7 +315,7 @@ deployments:
   owners:
   - ./usbharu-notes-read
   active_owner: ./usbharu-notes-read
-  content_hash: sha256:3b2970c8f2a5343a741c1087b0184fab2247c82f9e74689b3684687084553c3b
+  content_hash: sha256:17e08c74535f40a1f0ed51fadb35dac7860f8b8065af94a62c6c2310b75daa1a
 - kind: project-relative
   target: codex
   value: .agents/skills/usbharu-notes-read/scripts/find_notes.py
@@ -342,7 +342,7 @@ deployments:
   owners:
   - ./usbharu-notes-write
   active_owner: ./usbharu-notes-write
-  content_hash: sha256:11371f254487bb3cc2066a87d8dc70288f349ed7fd8a976255087fa88fcc0cd4
+  content_hash: sha256:4eb5af80bee0a276e21561d8f350732a18005254eb11016195b1e75aa0b81812
 - kind: project-relative
   target: codex
   value: .agents/skills/usbharu-notes-write/scripts/note.py
